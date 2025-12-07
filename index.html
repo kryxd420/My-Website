@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" type="text/css" href="resources/styles.css">
+    <link rel="icon" type="image/x-icon" href="media/icon.ico">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> <!-- i hate it -->
+    <title>Kryx.Dev</title>
+</head>
+<body class="cursor-default">
+    <div id="particles-js"></div>
+
+
+<div id="preload">
+
+  <h2>Welcome.</h2>
+
+</div>
+    
+<div id="hidden" class="disabled">
+
+
+  
+<h1>
+    <pre class="ascii">
+██╗  ██╗██████╗ ██╗   ██╗██╗  ██╗
+██║ ██╔╝██╔══██╗╚██╗ ██╔╝╚██╗██╔╝
+█████╔╝ ██████╔╝ ╚████╔╝  ╚███╔╝ 
+██╔═██╗ ██╔══██╗  ╚██╔╝   ██╔██╗ 
+██║  ██╗██║  ██║   ██║   ██╔╝ ██╗
+╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝
+    </pre>
+</h1>
+<h2>Fraud paid for this website.</h2>
+
+        <div id="main">
+        
+                <br><br>
+                <div class="widget-container">
+                        <a href="#" class="widget neon-box neon-text openCard" data-target="modal-about">
+                        <img src="media/about.png" alt="about"/>
+                        <span>/about_me</span>
+                        </a>
+
+                    <a href="#" class="widget neon-box neon-text openCard" data-target="modal-projects">
+                            <img src="media/projects.png" alt="projects"/>
+                            <span>/projects</span>
+                            </a>
+
+                    <a href="#" class="widget neon-box neon-text openCard" data-target="modal-setup">
+                            <img src="media/setup.png" alt="setup"/>
+                            <span>/setup</span>
+                            </a>
+                
+                    <a href="#" class="widget neon-box neon-text openCard" data-target="modal-resources">
+                        <img src="media/links.png" alt="resources"/>
+                        <span>/resources</span>
+                        </a>  
+                </div>
+                <br>
+                <small><a href="https://github.com/kryxd420" class="neon-text">Github</a></small>
+                <br>
+                <small>Last update: 12/07/2025</small>
+
+        </div>
+
+
+
+</div>
+
+<!-- modal about me -->
+
+<div id="modal-about" class="modal fixed inset-0 hidden z-50 flex items-center justify-center modal-closed">
+
+        <div class="overlay absolute inset-0 backdrop-blur-md bg-black/20 opacity-0 transition-opacity duration-300"></div>
+
+
+        <div class="relative bg-neutral-900/80 border border-white rounded-lg p-6 max-w-lg shadow-xl text-white z-10 neon-box text-left">
+        <h2 class="text-3xl mb-4 neon-text">About Me</h2>
+        <p class="mb-6">Hey! I’m Kryx, a technology student and self-taught enthusiast from Spain. In terms of technology, I’m interested in networking, cybersecurity, and a bit of programming. I enjoy experimenting with servers on my Raspberry Pi and other devices. Even though I love technology, it’s not my only hobby—I also enjoy music, skateboarding, and fashion.</p>
+        <p class="mb-6">I made this website to practice how websites and their maintenance work. If I ever apply for a j*b, I won’t be showing this website—it’s just a simple portfolio for my online persona.</p>
+        <p class="mb-6">Some of my skils include: </p>
+
+
+
+        <div class="flex justify-between space-x-8"> 
+
+            <div class="flex-1">
+                <p class="mb-2" style="text-decoration: underline;">Programming:</p> 
+                <ul class="list-disc list-inside ml-2"> 
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>C++</li>
+                </ul>
+            </div>
+            
+            <div class="flex-1">
+                <p class="mb-2" style="text-decoration: underline;">cybersecurity:</p>
+                <ul class="list-disc list-inside ml-2">
+                    <li>Reverse engineering</li>
+                    <li>Prompt injection</li>
+                    <li>Social engineering</li>
+                    <li>Malware analysis</li>
+                    <li>Cryptography</li>
+                    <li>Linux/Unix systems administration</li>
+                </ul>
+            </div>
+            
+        </div>
+            <br>
+           <p class="mb-2 text-center">Conctact:</p>
+           <p class="mb-2 text-center">Discord: @kryxd420</p>
+           <p class="mb-2 text-center">Email: contact@kryx.dev (i will respond with a different email):</p>
+
+
+                <div class="text-center mt-6"> 
+            <button class="closeCard text-white underline hover:text-gray-300 neon-text cursor-pointer">
+                Close
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- modal projects -->
+<div id="modal-projects" class="modal fixed inset-0 hidden z-50 flex items-center justify-center modal-closed">
+
+    <div class="overlay absolute inset-0 backdrop-blur-md bg-black/20 opacity-0 transition-opacity duration-300"></div>
+
+
+    <div class="relative bg-neutral-900/80 border border-white rounded-lg p-6 max-w-lg shadow-xl text-white z-10 neon-box text-left">
+        <h2 class="text-3xl mb-4 neon-text">My Projects</h2>
+        <p class="mb-6">Currently, I don’t have any big public projects that are active or worth noting. I’ve contributed to several open-source projects and worked on private ones, either on my own or with friends.</p>
+        <p class="mb-6">Some of my projects that are actually worth noting are:</p>
+
+        <div class="flex justify-between space-x-8"> 
+
+            <div class="flex-1">
+                <ul class="list-disc list-inside ml-2"> 
+                    <li>Kuromi-Multitool</li> <p>A .bat multitool i made to practice .bats (yes, really) to optimize, clean, desinfect and manage your system.</p>
+                    <br>
+                    <a href="https://web.archive.org/web/20250907135331/https://tetoware.neocities.org/" class="neon-text text-decoration:underline" target="_blank"><li>TetoWare.cc</li></a> <p>A currently abandoned and dead-forever (at least on my part) private external cheat for cs2 i made with a teamate.</p>
+
+                </ul>
+            </div>
+            
+        </div>
+
+                <div class="text-center mt-6"> 
+            <button class="closeCard text-white underline hover:text-gray-300 neon-text cursor-pointer">
+                Close
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- modal setups -->
+<div id="modal-setup" class="modal fixed inset-0 hidden z-50 flex items-center justify-center modal-closed">
+
+    <div class="overlay absolute inset-0 backdrop-blur-md bg-black/20 opacity-0 transition-opacity duration-300"></div>
+
+
+    <div class="relative bg-neutral-900/80 border border-white rounded-lg p-6 max-w-lg shadow-xl text-white z-10 neon-box text-left">
+        <h2 class="text-3xl mb-4 neon-text">My Setup</h2>
+        <p class="mb-6">Although I don't really like having the latest tech on the market (which is going to sound hypocritical later), I also don't like missing out on features that should be available on all models of a product, or having to keep track of how many days of support i have left on my product that just launched.</p>
+        <p class="mb-6">In my daily basis i use different pieces of tech, but here are the most "important":</p>
+
+        <div class="flex justify-between space-x-8"> 
+
+            <div class="flex-1">
+                <ul class="list-disc list-inside ml-2"> 
+                    <li>My main PC</li> <p>built it with a friend, it has an RTX 5070, with a Ryzen 7 7700X, 32GB of RAM and a 1TB nvme</p>
+                    <br>
+                    <li>Raspberry pi 4</li> <p>got it for free using the same method that paid for this website, i use it for my homeserver with dietpi, it currently runs Nextcloud for my own cloud, a Pi-hole, and a Jellyfin server with media that i clearly own in real life.</p>
+                    <br>
+                    <li>Thinkpad E470</li> <p>i haven't seen many people with this model of Thinkpad, got it for 80€ and replaced the battery for free (you know the drill), for the price i found it kinda fair, currently it runs on arch </p>
+                </ul>
+            </div>
+            
+        </div>
+
+                <div class="text-center mt-6"> 
+            <button class="closeCard text-white underline hover:text-gray-300 neon-text cursor-pointer">
+                Close
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- modal resources -->
+<div id="modal-resources" class="modal fixed inset-0 hidden z-50 flex items-center justify-center modal-closed">
+
+    <div class="overlay absolute inset-0 backdrop-blur-md bg-black/20 opacity-0 transition-opacity duration-300"></div>
+
+
+    <div class="relative bg-neutral-900/80 border border-white rounded-lg p-6 max-w-lg shadow-xl text-white z-10 neon-box text-left">
+        <h2 class="text-3xl mb-4 neon-text">Resources</h2>
+        <p class="mb-6">This is just a collection of websites, software and others that i personally recommend and use, alongside websites and projects from friends and people i know.</p>
+
+        <div class="flex justify-between space-x-8"> 
+
+            <div class="flex-1">
+                <ul class="list-disc list-inside ml-2">
+                    <a href="http://cobalt.tools/" class="neon-text text-decoration:underline" target="_blank"><li>Cobalt.tools</li></a> <p>The only media downloader that you will ever need, works on almost all websites with zero tracking and ad-free.</p>
+                    <br>
+                    <a href="https://vert.sh/" class="neon-text text-decoration:underline" target="_blank"><li>Vert.sh</li></a> <p>The file converter you'll love.</p>
+                    <br>
+                    <a href="https://massgrave.dev/" class="neon-text text-decoration:underline" target="_blank"><li>Massgrave.dev</li></a> <p>Activate Office and Windows for free.</p>
+                    <br>
+                    <a href="https://helium.computer/" class="neon-text text-decoration:underline" target="_blank"><li>Helium Browser</li></a> <p>From the developers of cobalt, Even better than Brave.</p>
+                    <br>
+                    <a href="https://pstream.mov/" class="neon-text text-decoration:underline" target="_blank"><li>P-Stream</li></a> <p>Watch movies and series for free.</p>
+                    <br>
+                    <a href="https://one.one.one.one/" class="neon-text text-decoration:underline" target="_blank"><li>WARP</li></a> <p>Cloudflare's free VPN, its great for bypassing websites that are blocked and downloading some things, but don't try to do anything very shady with it.</p>
+                </ul>    
+           
+             </div>
+            
+        </div>
+
+                <div class="text-center mt-6"> 
+            <button class="closeCard text-white underline hover:text-gray-300 neon-text cursor-pointer">
+                Close
+            </button>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <audio
+      id="music"
+      class="music"
+      src="media/audio.mp3"
+      autoplay
+      loop
+      onplaying=""
+      style="display: none"
+    ></audio>
+<script>
+        document.getElementById("music").pause();
+        document.getElementById("hidden").style = "opacity: 0; transition: 2s;";
+    
+        document.addEventListener("mousedown", handleMouseDown);
+    
+        function handleMouseDown() {
+            document.getElementById("music").play();
+            document.getElementById("preload").style = "opacity: 0; transition: 2s;";
+    
+            document.getElementById("hidden").style = "opacity: 1; transition: 4s;";
+
+            document.getElementById("hidden").classList.remove("disabled");
+    
+
+            document.getElementById("music").play();
+            document.removeEventListener("mousedown", handleMouseDown);
+        }
+
+            const musicElement = document.getElementById("music");
+
+
+
+
+        // MODALES DE MIERDA
+        document.querySelectorAll('.openCard').forEach(card => {
+            card.addEventListener('click', (e) => {
+                e.preventDefault();
+                const modalId = card.getAttribute('data-target');
+                const modal = document.getElementById(modalId);
+
+                modal.classList.remove('hidden');
+
+                const overlay = modal.querySelector('.overlay');
+
+                // Animación del modal y del cristal
+                requestAnimationFrame(() => {
+                    modal.classList.remove('modal-closed');
+                    modal.classList.add('modal-open');
+
+                    overlay.classList.remove('overlay-closed');
+                    overlay.classList.add('overlay-open');
+                });
+
+            });
+        });
+
+        document.querySelectorAll('.modal').forEach(modal => {
+            const overlay = modal.querySelector('.overlay');
+            const closeBtn = modal.querySelector('.closeCard');
+
+            const closeModal = () => {
+            modal.classList.remove('modal-open');
+            modal.classList.add('modal-closed');
+
+            const overlay = modal.querySelector('.overlay');
+            overlay.classList.remove('overlay-open');
+            overlay.classList.add('overlay-closed');
+
+
+                // Espera la animación antes de esconderlo
+                setTimeout(() => {
+                    modal.classList.add('hidden');
+                }, 300);
+            };
+
+            closeBtn.addEventListener('click', closeModal);
+            overlay.addEventListener('click', closeModal);
+        });
+
+      
+</script>
+
+
+
+
+</body>
+</html>
