@@ -1,13 +1,11 @@
 body{
-  background-color: black;
+  background:  linear-gradient(#00000099, #00000099), url("../media/background.jpg") no-repeat;
   image-rendering: optimizespeed;
   word-break: break-word;
   overflow-wrap: break-word;
   color: white;
   font-family: "VCR OSD Mono", sans-serif;
   text-align: center;
-  background-image: url("../media/girl.jpg");
-  background-repeat: no-repeat;
   background-size: cover;
 
 
@@ -152,7 +150,7 @@ body{
 @media (max-width: 768px) {
 
   body {
-    background-image: url("../media/mobile-girl.png"); 
+    background-image: url("../media/mobile-back.jpg"); 
     background-position: center top;
     background-size: cover;
   }
@@ -202,7 +200,9 @@ body{
   .modal .relative {
     width: 100%;
     max-width: 95%;
-    max-height: calc(100vh - 3rem);  /* un poco de margen por arriba y abajo */
-    overflow-y: auto;                /* scroll interno si el contenido es largo */
+    max-height: calc(100vh - 3rem);  
+    overflow-y: auto;                
   }
 }
+
+
